@@ -1,0 +1,11 @@
+# Large ML files
+*.pkl
+*.joblib
+*.h5
+
+# Datasets
+*.csv
+dataset/
+
+# Python cache
+__pycache__/
